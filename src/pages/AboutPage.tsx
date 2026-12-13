@@ -57,13 +57,11 @@ export function AboutPage() {
             </Reveal>
             <Reveal delay={0.1}>
               <p className="mt-7 text-base leading-relaxed text-ink-muted">
-                {settings.storeName} est une boutique de mode masculine indépendante installée à
-                Massira 1, Béni Mellal. Notre mission : rendre le streetwear premium accessible,
-                sans compromis sur la qualité ni sur le conseil.
+                {settings.storeName} est une marque de mode homme installée à Béni Mellal. Notre
+                univers : le streetwear et le casual chic, pensés pour l'homme qui affirme son style.
               </p>
               <p className="mt-4 text-base leading-relaxed text-ink-muted">
-                Nous sélectionnons chaque pièce nous-mêmes — tissus, coupes, finitions. Nos photos
-                montrent les vrais produits, portés en conditions réelles. Ce que vous voyez est ce
+                Nous livrons partout au Maroc. Pour toute question sur une pièce, écrivez-nous sur WhatsApp. Ce que vous voyez est ce
                 que vous recevez.
               </p>
               <p className="mt-4 text-base leading-relaxed text-ink-muted">
@@ -88,13 +86,13 @@ export function AboutPage() {
             {[
               {
                 icon: Users,
-                title: `${settings.followersLabel} abonnés`,
-                text: `Une communauté fidèle sur Instagram ${settings.instagramHandle}.`,
+                title: 'Mode homme de luxe',
+                text: 'Streetwear et casual chic, pour l\'homme qui affirme son style.',
               },
               {
                 icon: MapPin,
                 title: 'Boutique physique',
-                text: 'Un vrai lieu à Massira 1, Béni Mellal — venez nous voir.',
+                text: 'Hay Safa, Béni Mellal, en face du restaurant Manhattan.',
               },
               {
                 icon: Truck,

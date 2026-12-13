@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
-import { Clock, MapPin, MessageCircle, Navigation, Phone, AtSign, Facebook, Instagram, Truck } from 'lucide-react';
+import { Clock, MapPin, MessageCircle, Navigation, Phone, Instagram, Truck } from 'lucide-react'
+import { BRAND } from '../lib/config';
 import { useSettings } from '../context/SettingsContext';
 import { Reveal } from '../components/ui/Section';
 import { simpleWhatsAppLink } from '../lib/format';
@@ -47,44 +48,19 @@ export function ContactPage() {
               <h2 className="font-display text-lg font-bold uppercase tracking-widest text-ink">WhatsApp</h2>
               <p className="text-sm text-ink-muted">Le plus rapide — commandes et conseils.</p>
               <span className="mt-auto font-display text-base font-semibold text-ink transition group-hover:text-success">
-                +212 6 15 61 44 51
+                {BRAND.whatsappDisplay}
               </span>
             </a>
           </Reveal>
 
-          {/* Instagram / Facebook / Threads */}
+          {/* Instagram */}
           <Reveal delay={0.07}>
             <div className="flex h-full flex-col gap-4 border border-ink/10 bg-white p-8">
-              <span className="flex h-12 w-12 items-center justify-center rounded-full bg-beige-light text-gold-dark">
-                <Instagram size={20} />
-              </span>
-              <h2 className="font-display text-lg font-bold uppercase tracking-widest text-ink">Réseaux</h2>
-              <div className="space-y-3 text-sm">
-                <a
-                  href={settings.instagramUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-2.5 text-ink-muted transition hover:text-gold-dark"
-                >
-                  <Instagram size={15} /> {settings.instagramHandle}
-                </a>
-                <a
-                  href={settings.facebookUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-2.5 text-ink-muted transition hover:text-gold-dark"
-                >
-                  <Facebook size={15} /> Chic Store
-                </a>
-                <a
-                  href={settings.threadsUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-2.5 text-ink-muted transition hover:text-gold-dark"
-                >
-                  <AtSign size={15} /> {settings.instagramHandle}
-                </a>
-              </div>
+              <span className="flex h-12 w-12 items-center justify-center rounded-full bg-beige-light text-gold-dark"><Instagram size={20} /></span>
+              <h2 className="font-display text-lg font-bold uppercase tracking-widest text-ink">Instagram</h2>
+              <a href={settings.instagramUrl} target="_blank" rel="noopener noreferrer" className="mt-auto flex items-center gap-2.5 text-sm text-ink-muted transition hover:text-gold-dark">
+                <Instagram size={15} /> {settings.instagramHandle}
+              </a>
             </div>
           </Reveal>
 
@@ -143,8 +119,7 @@ export function ContactPage() {
                   Horaires d'ouverture
                 </h3>
                 <p className="mt-2 text-sm text-ink-muted">
-                  Ouvert tous les jours — passez nous voir à Massira 1, Béni Mellal. Horaires
-                  détaillés disponibles sur WhatsApp.
+                  Passez nous voir à Hay Safa, Béni Mellal, en face du restaurant Manhattan. Pour les horaires, écrivez-nous sur WhatsApp.
                 </p>
               </div>
             </div>
